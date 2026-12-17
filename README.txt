@@ -17,3 +17,5 @@ CONDIÇÕES DE VISITA:
 - Praia do Saco em Marechal Deodoro/AL existe, conforme guia turístico local: https://descubramarechal.com.br/tudo_nosso/praia-saco/
 - Os valores, funcionamento no Natal, balneabilidade e marés precisam ser reconfirmados.
 - Verifique os direitos das imagens antes de publicar em site aberto.
+
+UPDATE (v7): The service worker now fetches the newest HTML and photos while online, and serves cached files only when offline. If the previous version is still visible, open the site in a private tab or clear site data once, then reload.
